@@ -2,11 +2,11 @@ ANAGHA V.S. — ACADEMIC WEBSITE
 
 Contents:
   index.html                  Website (HTML/CSS/JS in one file)
-  assets/Anagha_VS_CV.pdf     CV download
+  assets/Anagha_Soman_CV.pdf     CV download
 
 HOW TO PUBLISH ON GITHUB PAGES
 1. Sign in at github.com and create a new PUBLIC repository named YOURUSERNAME.github.io
-2. Choose "Add file" > "Upload files" and upload index.html and the assets folder contents, keeping the assets/Anagha_VS_CV.pdf path.
+2. Choose "Add file" > "Upload files" and upload index.html and the assets folder contents, keeping the assets/Anagha_  Soman_CV.pdf path.
    Alternative: extract this ZIP locally and upload the files via GitHub's upload interface (GitHub preserves folders when you drag the folder).
 3. Commit changes. Visit Settings > Pages and set Build and deployment > Source to "Deploy from a branch", branch "main", folder "/ (root)". Save.
 4. After deployment, open https://YOURUSERNAME.github.io
